@@ -1,20 +1,7 @@
-# Mensageria sem mistério
+# Mensageria
 
-Filas, tópicos, pub/sub, eventos e DLQ com exemplos pequenos.
+Mensageria entra no componente de versionamento e sistemas de mensageria que vou dar para o terceiro ano. Começar direto por Kafka ou RabbitMQ, para quem ainda está firmando Python, tende a virar só nome difícil.
 
-## Para quem é
-Alunos do ensino médio técnico em Desenvolvimento de Sistemas e professores que querem material em português.
+Prefiro começar pela ideia de fila: um sistema deixa um pedido, outro processa quando consegue. Depois entram tópicos, publicação e assinatura, eventos e a fila de mensagens que falharam.
 
-## Como usar em aula
-1. Comece pelo conceito em linguagem simples.
-2. Mostre um exemplo pequeno funcionando.
-3. Peça uma alteração guiada.
-4. Feche com desafio e explicação do aluno.
-
-## Trilhas iniciais
-- `fila-simples/`
-- `pub-sub/`
-- `dlq/`
-
-## Critério de qualidade
-Código testado, README claro, sem dados pessoais de alunos e sem promessas exageradas.
+O exemplo de `fila-simples/fila.py` é propositalmente pequeno. A intenção é o aluno enxergar a fila funcionando antes de conhecer uma ferramenta profissional.
