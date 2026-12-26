@@ -1,13 +1,5 @@
-# Fila Simples
+# Fila simples
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+Rode o `fila.py` e acompanhe os pedidos entrando e sendo processados. É uma fila de verdade, só que sem a parte complicada das ferramentas profissionais.
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+Depois, faça um pedido falhar e pense: ele volta para a fila, espera um pouco ou vai para outro lugar? Essa decisão aparece em sistema real o tempo todo.
