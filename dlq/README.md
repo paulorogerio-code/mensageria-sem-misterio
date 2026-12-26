@@ -1,13 +1,5 @@
-# Dlq
+# DLQ, a fila dos problemas
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+DLQ é a fila para onde vão mensagens que falharam várias vezes. Ela não é uma lixeira para esquecer o erro. É um lugar para investigar sem travar o restante do sistema.
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+Pergunta importante: depois de corrigir o problema, como essas mensagens voltam a ser processadas sem duplicar pedido ou cobrança?
