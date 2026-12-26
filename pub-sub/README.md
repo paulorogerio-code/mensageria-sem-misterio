@@ -1,13 +1,5 @@
-# Pub Sub
+# Publicação e assinatura
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+Numa fila comum, uma mensagem costuma ser processada por um consumidor. No modelo de publicação e assinatura, vários interessados podem receber o mesmo evento.
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+Pense num aviso de “pedido aprovado”: estoque, nota fiscal e cliente talvez precisem saber. Nem todo mundo precisa da mesma informação, nem ao mesmo tempo.
